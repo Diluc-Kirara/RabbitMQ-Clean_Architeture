@@ -1,0 +1,17 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\bin\Debug\net8.0\RabbitMQAlbumBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQ.CC8E2CF0.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\refint\RabbitMQAlbumBuilder.Infrastructure.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\RabbitMQAlbumBuilder.Infrastructure.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Infrastructure\obj\Debug\net8.0\ref\RabbitMQAlbumBuilder.Infrastructure.dll

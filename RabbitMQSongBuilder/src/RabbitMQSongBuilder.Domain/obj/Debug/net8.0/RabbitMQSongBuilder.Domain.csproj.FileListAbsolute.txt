@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\bin\Debug\net8.0\RabbitMQSongBuilder.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\bin\Debug\net8.0\RabbitMQSongBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\bin\Debug\net8.0\RabbitMQSongBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\refint\RabbitMQSongBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\RabbitMQSongBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Domain\obj\Debug\net8.0\ref\RabbitMQSongBuilder.Domain.dll

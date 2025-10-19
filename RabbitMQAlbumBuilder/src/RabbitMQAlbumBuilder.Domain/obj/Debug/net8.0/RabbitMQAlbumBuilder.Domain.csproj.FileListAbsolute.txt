@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\bin\Debug\net8.0\RabbitMQAlbumBuilder.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\bin\Debug\net8.0\RabbitMQAlbumBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\bin\Debug\net8.0\RabbitMQAlbumBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\refint\RabbitMQAlbumBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\RabbitMQAlbumBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQAlbumBuilder\src\RabbitMQAlbumBuilder.Domain\obj\Debug\net8.0\ref\RabbitMQAlbumBuilder.Domain.dll

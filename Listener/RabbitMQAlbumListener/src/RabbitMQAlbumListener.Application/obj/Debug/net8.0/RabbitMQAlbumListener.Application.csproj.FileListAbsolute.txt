@@ -1,0 +1,15 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\bin\Debug\net8.0\RabbitMQAlbumListener.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\bin\Debug\net8.0\RabbitMQAlbumListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\bin\Debug\net8.0\RabbitMQAlbumListener.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\bin\Debug\net8.0\RabbitMQAlbumListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\bin\Debug\net8.0\RabbitMQAlbumListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQ.F9B73630.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\refint\RabbitMQAlbumListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\RabbitMQAlbumListener.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQAlbumListener\src\RabbitMQAlbumListener.Application\obj\Debug\net8.0\ref\RabbitMQAlbumListener.Application.dll

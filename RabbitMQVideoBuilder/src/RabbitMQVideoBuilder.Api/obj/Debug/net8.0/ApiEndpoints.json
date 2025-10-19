@@ -1,0 +1,45 @@
+[
+  {
+    "ContainingType": "RabbitMQVideoBuilder.Api.Endpoints.VideoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapVideoEndpoints\u003Eb__0_0",
+    "RelativePath": "api/files/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "RabbitMQVideoBuilder.Application.DTO_s.VideoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "RabbitMQVideoBuilder.Api.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[RabbitMQVideoBuilder.Api.WeatherForecast, RabbitMQVideoBuilder.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

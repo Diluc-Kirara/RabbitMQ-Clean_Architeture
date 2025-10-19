@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\bin\Debug\net8.0\RabbitMQPlaylistListener.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\bin\Debug\net8.0\RabbitMQPlaylistListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\bin\Debug\net8.0\RabbitMQPlaylistListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\refint\RabbitMQPlaylistListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\RabbitMQPlaylistListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQPlaylistListener\src\RabbitMQPlaylistListener.Domain\obj\Debug\net8.0\ref\RabbitMQPlaylistListener.Domain.dll

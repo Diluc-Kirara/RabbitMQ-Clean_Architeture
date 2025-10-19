@@ -1,0 +1,11 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\bin\Debug\net8.0\RabbitMQSongListener.Domain.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\bin\Debug\net8.0\RabbitMQSongListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\bin\Debug\net8.0\RabbitMQSongListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\refint\RabbitMQSongListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\RabbitMQSongListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQSongListener\src\RabbitMQSongListener.Domain\obj\Debug\net8.0\ref\RabbitMQSongListener.Domain.dll

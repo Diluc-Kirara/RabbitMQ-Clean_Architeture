@@ -1,0 +1,15 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\bin\Debug\net8.0\RabbitMQSongBuilder.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\bin\Debug\net8.0\RabbitMQSongBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\bin\Debug\net8.0\RabbitMQSongBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\bin\Debug\net8.0\RabbitMQSongBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\bin\Debug\net8.0\RabbitMQSongBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQ.73EFA934.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\refint\RabbitMQSongBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\RabbitMQSongBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQSongBuilder\src\RabbitMQSongBuilder.Application\obj\Debug\net8.0\ref\RabbitMQSongBuilder.Application.dll

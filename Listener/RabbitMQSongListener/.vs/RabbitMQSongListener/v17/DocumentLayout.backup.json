@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA44B59-F9BC-47B4-9F53-911B01796897}|src\\RabbitMQSongListener.Infrastructure\\RabbitMQSongListener.Infrastructure.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\rabbitmq\\listener\\rabbitmqsonglistener\\src\\rabbitmqsonglistener.infrastructure\\persistence\\configurations\\songconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA44B59-F9BC-47B4-9F53-911B01796897}|src\\RabbitMQSongListener.Infrastructure\\RabbitMQSongListener.Infrastructure.csproj|solutionrelative:src\\rabbitmqsonglistener.infrastructure\\persistence\\configurations\\songconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBCE34EC-680F-4C8D-A1BA-77412BB0C471}|src\\RabbitMQSongListener.Domain\\RabbitMQSongListener.Domain.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\rabbitmq\\listener\\rabbitmqsonglistener\\src\\rabbitmqsonglistener.domain\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBCE34EC-680F-4C8D-A1BA-77412BB0C471}|src\\RabbitMQSongListener.Domain\\RabbitMQSongListener.Domain.csproj|solutionrelative:src\\rabbitmqsonglistener.domain\\entities\\song.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251019095241_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs",
+              "RelativeToolTip": "src\\RabbitMQSongListener.Infrastructure\\Migrations\\20251019095241_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:52:41.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SongConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Infrastructure\\Persistence\\Configurations\\SongConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQSongListener.Infrastructure\\Persistence\\Configurations\\SongConfiguration.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Infrastructure\\Persistence\\Configurations\\SongConfiguration.cs",
+              "RelativeToolTip": "src\\RabbitMQSongListener.Infrastructure\\Persistence\\Configurations\\SongConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:51:49.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Song.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Domain\\Entities\\Song.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQSongListener.Domain\\Entities\\Song.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\Listener\\RabbitMQSongListener\\src\\RabbitMQSongListener.Domain\\Entities\\Song.cs",
+              "RelativeToolTip": "src\\RabbitMQSongListener.Domain\\Entities\\Song.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:51:14.564Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

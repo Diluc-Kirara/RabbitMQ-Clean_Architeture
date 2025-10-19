@@ -1,0 +1,15 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\bin\Debug\net8.0\RabbitMQPlaylistBuilder.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\bin\Debug\net8.0\RabbitMQPlaylistBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\bin\Debug\net8.0\RabbitMQPlaylistBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\bin\Debug\net8.0\RabbitMQPlaylistBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\bin\Debug\net8.0\RabbitMQPlaylistBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQ.D0A7F34E.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\refint\RabbitMQPlaylistBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\RabbitMQPlaylistBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQPlaylistBuilder\src\RabbitMQPlaylistBuilder.Application\obj\Debug\net8.0\ref\RabbitMQPlaylistBuilder.Application.dll

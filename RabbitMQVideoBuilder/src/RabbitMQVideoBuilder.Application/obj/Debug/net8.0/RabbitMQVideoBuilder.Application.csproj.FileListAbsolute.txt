@@ -1,0 +1,15 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\bin\Debug\net8.0\RabbitMQVideoBuilder.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\bin\Debug\net8.0\RabbitMQVideoBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\bin\Debug\net8.0\RabbitMQVideoBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\bin\Debug\net8.0\RabbitMQVideoBuilder.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\bin\Debug\net8.0\RabbitMQVideoBuilder.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQ.AF2940D6.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\refint\RabbitMQVideoBuilder.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\RabbitMQVideoBuilder.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\RabbitMQVideoBuilder\src\RabbitMQVideoBuilder.Application\obj\Debug\net8.0\ref\RabbitMQVideoBuilder.Application.dll

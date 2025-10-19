@@ -1,0 +1,15 @@
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\bin\Debug\net8.0\RabbitMQVideoListener.Application.deps.json
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\bin\Debug\net8.0\RabbitMQVideoListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\bin\Debug\net8.0\RabbitMQVideoListener.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\bin\Debug\net8.0\RabbitMQVideoListener.Domain.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\bin\Debug\net8.0\RabbitMQVideoListener.Domain.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.csproj.AssemblyReference.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.AssemblyInfoInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.AssemblyInfo.cs
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQ.0EDD8CE8.Up2Date
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\refint\RabbitMQVideoListener.Application.dll
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\RabbitMQVideoListener.Application.pdb
+C:\Users\Windows 11\OneDrive\Рабочий стол\RabbitMQ\Listener\RabbitMQVideoListener\src\RabbitMQVideoListener.Application\obj\Debug\net8.0\ref\RabbitMQVideoListener.Application.dll

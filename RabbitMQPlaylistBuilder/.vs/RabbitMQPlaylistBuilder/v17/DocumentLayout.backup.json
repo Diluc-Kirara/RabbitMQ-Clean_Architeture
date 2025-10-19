@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D797AC2-6C5C-4543-B1FD-DD1C44B2C52A}|src\\RabbitMQPlaylistBuilder.Application\\RabbitMQPlaylistBuilder.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\rabbitmq\\rabbitmqplaylistbuilder\\src\\rabbitmqplaylistbuilder.application\\services\\playlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D797AC2-6C5C-4543-B1FD-DD1C44B2C52A}|src\\RabbitMQPlaylistBuilder.Application\\RabbitMQPlaylistBuilder.Application.csproj|solutionrelative:src\\rabbitmqplaylistbuilder.application\\services\\playlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D797AC2-6C5C-4543-B1FD-DD1C44B2C52A}|src\\RabbitMQPlaylistBuilder.Application\\RabbitMQPlaylistBuilder.Application.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\rabbitmq\\rabbitmqplaylistbuilder\\src\\rabbitmqplaylistbuilder.application\\dto\u0027s\\playlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D797AC2-6C5C-4543-B1FD-DD1C44B2C52A}|src\\RabbitMQPlaylistBuilder.Application\\RabbitMQPlaylistBuilder.Application.csproj|solutionrelative:src\\rabbitmqplaylistbuilder.application\\dto\u0027s\\playlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01C86F2C-5534-48E7-ABBA-6E3047CDCA8C}|src\\RabbitMQPlaylistBuilder.Domain\\RabbitMQPlaylistBuilder.Domain.csproj|c:\\users\\windows 11\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\rabbitmq\\rabbitmqplaylistbuilder\\src\\rabbitmqplaylistbuilder.domain\\entities\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01C86F2C-5534-48E7-ABBA-6E3047CDCA8C}|src\\RabbitMQPlaylistBuilder.Domain\\RabbitMQPlaylistBuilder.Domain.csproj|solutionrelative:src\\rabbitmqplaylistbuilder.domain\\entities\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlaylistDto.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Application\\DTO\u0027s\\PlaylistDto.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQPlaylistBuilder.Application\\DTO\u0027s\\PlaylistDto.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Application\\DTO\u0027s\\PlaylistDto.cs",
+              "RelativeToolTip": "src\\RabbitMQPlaylistBuilder.Application\\DTO\u0027s\\PlaylistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:25:38.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlaylistService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Application\\Services\\PlaylistService.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQPlaylistBuilder.Application\\Services\\PlaylistService.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Application\\Services\\PlaylistService.cs",
+              "RelativeToolTip": "src\\RabbitMQPlaylistBuilder.Application\\Services\\PlaylistService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:25:34.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Domain\\Entities\\Playlist.cs",
+              "RelativeDocumentMoniker": "src\\RabbitMQPlaylistBuilder.Domain\\Entities\\Playlist.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\RabbitMQ\\RabbitMQPlaylistBuilder\\src\\RabbitMQPlaylistBuilder.Domain\\Entities\\Playlist.cs",
+              "RelativeToolTip": "src\\RabbitMQPlaylistBuilder.Domain\\Entities\\Playlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T09:25:08.309Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

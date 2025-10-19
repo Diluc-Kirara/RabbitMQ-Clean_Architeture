@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "msvFE59oKgs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Windows 11\\OneDrive\\Рабочий стол\\RabbitMQ\\Listener\\RabbitMQAlbumListener\\src\\RabbitMQAlbumListener.Application\\RabbitMQAlbumListener.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Windows 11\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
